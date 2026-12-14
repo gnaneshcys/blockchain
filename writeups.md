@@ -2,7 +2,7 @@
 
 ```Finding Flags```
 
-I paste the given flag and click submit .
+I paste the given  flag and click submit .
 
 **FLAG:**
 ```
@@ -13,6 +13,7 @@ crypto{y0ur_f1rst_fl4g}
 
 I downloaded the given file and run the code in IDLE , the output of the code is our flag.
 
+**FLAG:**
 ```
 crypto{z3n_0f_pyth0n}
 ```
@@ -22,15 +23,18 @@ crypto{z3n_0f_pyth0n}
 I assign the given array to a variable and run chr() function for each integer using for loop
 to convert them into ascii text and joined them.
 
+**CODE:**
 ```
-code:
 a=[99, 114, 121, 112, 116, 111, 123, 65, 83, 67, 73, 73, 95, 112, 114, 49, 110, 116, 52, 98, 108, 51, 125]
 result=""
 for i in a:
     result=result+chr(i)
 print(result)
+```
 
-Flag:
+**Flag:**
+
+```
 crypto{ASCII_pr1nt4bl3}
 ```
 
