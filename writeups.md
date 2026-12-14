@@ -42,8 +42,41 @@ crypto{ASCII_pr1nt4bl3}
 
 I assigned the given hexadecimal string to a variable ,used 'bytes.fromhex() function to convert it into byte object and decode it into a readable string.
 
+**CODE:**
+
 ```
-code:
+a="63727970746f7b596f755f77696c6c5f62655f776f726b696e675f776974685f6865785f737472696e67735f615f6c6f747d"
+flag=bytes.fromhex(a).decode("ascii")
+print(flag)
+```
+
+**FLAG:**
+
+```
+crypto{You_will_be_working_with_hex_strings_a_lot}
+```
+
+```BASE 64```
+
+First I convert the given hexadecimal string into bytes by using bytes.fromhex() function and encode it by using base64.b64encode() function and decode it into readable string.
+
+**CODE:**
+```
+import base64
+a="72bca9b68fc16ac7beeb8f849dca1d8a783e8acf9679bf9269f7bf"
+result=bytes.fromhex(a)
+flag=base64.b64encode(result).decode("ascii")
+print(flag)
+```
+
+**FLAG:**
+```
+crypto/Base+64+Encoding+is+Web+Safe/
+```
+
+
+
+
 
 
 
