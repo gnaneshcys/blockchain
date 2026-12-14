@@ -1,9 +1,10 @@
-INTRODUCTION TO CRYTO HACK
+**INTRODUCTION TO CRYTO HACK**
 
 ```Finding Flags```
 
 I paste the given flag and click submit .
 
+**FLAG:**
 ```
 crypto{y0ur_f1rst_fl4g}
 ```
@@ -28,13 +29,20 @@ result=""
 for i in a:
     result=result+chr(i)
 print(result)
+
 Flag:
 crypto{ASCII_pr1nt4bl3}
 ```
 
 ```HEX```
 
-**flag:**
+I assigned the given hexadecimal string to a variable ,used 'bytes.fromhex() function to convert it into byte object and decode it into a readable string.
+
+```
+code:
+
+
+
 
 
 
