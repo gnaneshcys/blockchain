@@ -74,6 +74,25 @@ print(flag)
 crypto/Base+64+Encoding+is+Web+Safe/
 ```
 
+``` BYTES AND BIG INTEGERS```
+
+First I installed PyCryptodome and imported long_to_bytes function. Then I stored the given integer to a variable and convert it into bytes by using long_to_bytes() function and decoded it to get a flag.
+
+**CODE:**
+```
+from Crypto.Util.number import long_to_bytes
+n=11515195063862318899931685488813747395775516287289682636499965282714637259206269
+m=long_to_bytes(n)
+print(m.decode("ascii"))
+```
+
+**FLAG:**
+```
+crypto{3nc0d1n6_4ll_7h3_w4y_d0wn}
+```
+
+
+
 
 
 
