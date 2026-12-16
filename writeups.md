@@ -9,7 +9,7 @@ I paste the given  flag and click submit .
 crypto{y0ur_f1rst_fl4g}
 ```
 
-```GREAT SNAKES```
+**GREAT SNAKES**
 
 I downloaded the given file and run the code in IDLE , the output of the code is our flag.
 
@@ -18,7 +18,7 @@ I downloaded the given file and run the code in IDLE , the output of the code is
 crypto{z3n_0f_pyth0n}
 ```
 
-```ASCII```
+**ASCII**
 
 I assign the given array to a variable and run chr() function for each integer using for loop
 to convert them into ascii text and joined them.
@@ -38,7 +38,7 @@ print(result)
 crypto{ASCII_pr1nt4bl3}
 ```
 
-```HEX```
+**HEX**
 
 I assigned the given hexadecimal string to a variable ,used 'bytes.fromhex() function to convert it into byte object and decode it into a readable string.
 
@@ -56,7 +56,7 @@ print(flag)
 crypto{You_will_be_working_with_hex_strings_a_lot}
 ```
 
-```BASE 64```
+**BASE 64**
 
 First I convert the given hexadecimal string into bytes by using bytes.fromhex() function and encode it by using base64.b64encode() function and decode it into readable string.
 
@@ -74,7 +74,7 @@ print(flag)
 crypto/Base+64+Encoding+is+Web+Safe/
 ```
 
-``` BYTES AND BIG INTEGERS```
+**BYTES AND BIG INTEGERS**
 
 First I installed PyCryptodome and imported long_to_bytes function. Then I stored the given integer to a variable and convert it into bytes by using long_to_bytes() function and decoded it to get a flag.
 
@@ -91,7 +91,7 @@ print(m.decode("ascii"))
 crypto{3nc0d1n6_4ll_7h3_w4y_d0wn}
 ```
 
-```XOR STATER```
+**XOR STATER**
 
 First I convert the given text into number and perform xor operation with 13 and convert the result back into string and submit the flag as crypto{obtained_string}.
 We can also do it by using xor() function by importing from pwn tools
@@ -116,7 +116,7 @@ print(result)
 crypto{aloha}
 ```
 
-```XOR PROPERTIES```
+**XOR PROPERTIES**
 
 First i convert the the given hexadecimal string to raw bytes by using bytes.fromhex() function.
 Next created a empty list named 'a' and by using for loop I applied xor operation for individual bits of key1 , key2_xor_key3,c and appened the result into the empty list. Next I applied bytes(a)
@@ -140,9 +140,9 @@ print(f"Flag: {flag}")
 crypto{x0r_i5_ass0c1at1v3}
 ```
 
-```FAVOURITE FLAG```
+**FAVOURITE FLAG**
 
-first I convert the given hexadecimal string into raw bytes . Next I perform Xor() operation on rawbytes and the numbers from 0 to 255 seperately by using for loop. Next I convert the result into letters and check if it starts with crypto{ . If yes , print the flag else continue the loop by further numbers.
+first I convert the given hexadecimal string into raw bytes . Next I perform Xor() operation on rawbytes and the numbers from 0 to 255 seperately by using for loop. Next I convert the result into letters and check if it starts with crypto{ . If yes , print the flag else continue the loop by further numbers upto 255.
 
 **CODE:**
 ```
@@ -166,7 +166,8 @@ for key in range(256):
 crypto{0x10_15_my_f4v0ur173_by7e}
 ```
 
-```You either know, XOR you donot```
+**YOU EITHER KNOW,XOR YOU DON'T**
+
 First i convert the hexadecimal string into rawbytes by using bytes.fromhex() function. we know that every flag starts with crypto{ , so I convert it into binary and perform xor() operation for rawbytes and binary of crypto{ . Then I convert the result into letters .Therefore the key is obtained 'myXORke' = 'myXORkey'  . this key is repeated for the entire  flag to perform xor operation . After performing xor operation the result is converted into letters therefore,the flag is obtained.
 
 **CODE:**
