@@ -4,7 +4,7 @@
 
 I paste the given  flag and click submit .
 
-**FLAG:**
+*FLAG:*
 ```
 crypto{y0ur_f1rst_fl4g}
 ```
